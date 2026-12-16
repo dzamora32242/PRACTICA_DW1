@@ -1,0 +1,11 @@
+/* ==========================================================
+   DevBoard — hoja de estilos única (mobile-first)
+   Orden sugerido (ver docs/plan_de_trabajo.md, fase 1):
+   1. Variables (:root)
+   2. Reset básico
+   3. Tipografía y enlaces
+   4. Componentes: botones, tarjetas, insignias, formularios
+   5. Cabecera, menú y pie
+   6. Estilos de cada página
+   7. Media queries (tablet ≥ 768px, escritorio ≥ 1024px)
+   ========================================================== */
